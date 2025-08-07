@@ -1,0 +1,5 @@
+#These paths or files will be ignored
+### IntelliJ IDEA ###
+.idea/
+out/
+SE350 Stock Exchange.iml
